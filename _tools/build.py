@@ -63,7 +63,10 @@ def head(meta):
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:site_name" content="English A+">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{SITE}/assets/shots/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/icon.svg">
 <link rel="stylesheet" href="/assets/site.css">
