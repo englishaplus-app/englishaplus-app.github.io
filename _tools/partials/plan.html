@@ -1,0 +1,32 @@
+<section class="tool" id="lap-lich" aria-labelledby="pl-title" data-store="{{STORE}}">
+  <span class="tool-tag">Công cụ miễn phí · 1 phút</span>
+  <h2 id="pl-title">Lập lịch ôn thi học kì 1 cho con</h2>
+  <p class="mt0">Chọn lớp, ngày thi và thời gian con học mỗi ngày. Lịch hiện ngay bên dưới, bố mẹ in ra dán bàn học. Mọi thứ chạy trên trang này, không gửi đi đâu.</p>
+  <form id="pl" novalidate>
+    <fieldset>
+      <legend>1. Con học lớp mấy?</legend>
+      <div class="opts pl-grade">
+        <div class="opt"><input type="radio" name="g" id="g1" value="1"><label for="g1">Lớp 1</label></div>
+        <div class="opt"><input type="radio" name="g" id="g2" value="2"><label for="g2">Lớp 2</label></div>
+        <div class="opt"><input type="radio" name="g" id="g3" value="3" checked><label for="g3">Lớp 3</label></div>
+        <div class="opt"><input type="radio" name="g" id="g4" value="4"><label for="g4">Lớp 4</label></div>
+        <div class="opt"><input type="radio" name="g" id="g5" value="5"><label for="g5">Lớp 5</label></div>
+      </div>
+    </fieldset>
+    <div class="pl-row">
+      <label for="pl-date">2. Ngày con thi tiếng Anh<input type="date" id="pl-date" required></label>
+      <label for="pl-unit">3. Đề thi tới Unit mấy?<select id="pl-unit"></select></label>
+    </div>
+    <div class="pl-row">
+      <label for="pl-min">4. Mỗi ngày con học bao lâu?<select id="pl-min">
+        <option value="15">15 phút</option><option value="20" selected>20 phút</option><option value="30">30 phút</option><option value="45">45 phút</option>
+      </select></label>
+      <label for="pl-sun">5. Ngày nghỉ<select id="pl-sun">
+        <option value="none">Học cả tuần</option><option value="0" selected>Nghỉ Chủ nhật</option><option value="6">Nghỉ thứ Bảy</option>
+      </select></label>
+    </div>
+    <p class="fine mt0" id="pl-hint">Chưa chắc thi tới Unit mấy thì hỏi cô giáo hoặc xem đề cương trường gửi về. Lớp 3–5 sách Global Success thường thi học kì 1 tới Unit 10.</p>
+  </form>
+  <div class="result" id="pl-result" aria-live="polite"></div>
+</section>
+<script src="/assets/plan.js" defer></script>
