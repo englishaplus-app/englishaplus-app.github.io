@@ -17,11 +17,11 @@ import json, re, html, pathlib, datetime
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://englishaplus-app.github.io"
-APP_NAME = "English A+ Ôn Tập Lớp 1-5"
+APP_NAME = "English A+: Ôn Thi Tiểu Học"
 APP_ID = "6839638043"
 PT = ""          # provider token from an App Store Connect campaign link (optional)
 GSC = ""         # optional google-site-verification token
-CONTACT = "thailong.hui@gmail.com"
+CONTACT = "englisha.app@gmail.com"
 
 
 def store_url(ct):
@@ -132,7 +132,7 @@ def footer():
     year = datetime.date.today().year
     return f"""</main>
 <footer class="site-footer"><div class="wrap">
-  <div><strong>English A+</strong> · Ôn tập tiếng Anh Lớp 1–5 theo sách Global Success<br>© {year} Vũ Đình Long · <a href="mailto:{CONTACT}">{CONTACT}</a><br><span style="font-size:13px">Ứng dụng độc lập, không phải sản phẩm chính thức của nhà xuất bản.</span></div>
+  <div><strong>English A+</strong> · Ôn thi tiếng Anh tiểu học Lớp 1–5 theo sách Global Success<br>© {year} Vũ Đình Long · <a href="mailto:{CONTACT}">{CONTACT}</a><br><span style="font-size:13px">Ứng dụng độc lập, không phải sản phẩm chính thức của nhà xuất bản.</span></div>
   <nav aria-label="Chân trang">
     <a href="/huong-dan/">Hướng dẫn</a><a href="/support.html">Hỗ trợ</a><a href="/privacy.html">Quyền riêng tư</a>
   </nav>
