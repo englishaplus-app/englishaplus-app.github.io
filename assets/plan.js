@@ -110,7 +110,7 @@
       '<div class="table-wrap"><table class="pl-table"><thead><tr><th>Ngày</th><th>Ôn gì</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
       '<div class="cta-row no-print"><button type="button" class="btn btn-ghost btn-sm" id="pl-print">In lịch này</button>' +
       '<a class="btn btn-primary btn-sm" href="' + esc(form.closest('.tool').getAttribute('data-store') || '/') + '">Ôn từng Unit trong English A+</a></div>' +
-      '<p class="also">Trong app English A+, con chọn Lớp ' + g + ', vào đúng Unit trong lịch, mỗi Unit có sẵn từ vựng, nghe, đọc, viết và trận đấu trùm cuối bài. Phần Đề thi có đề cuối kì tính giờ cho buổi thi thử.</p>';
+      '<p class="also">Trong app English A+, con chọn Lớp ' + g + ', vào đúng Unit trong lịch, mỗi Unit có từ vựng có hình, luyện nói và bài hát. Buổi thi thử thì dùng đề kiểm tra cuối kì trong phần ôn tập.</p>';
     var pb = document.getElementById('pl-print');
     if (pb) pb.addEventListener('click', function () { window.print(); });
   }
